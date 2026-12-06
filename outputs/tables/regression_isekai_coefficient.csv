@@ -1,0 +1,4 @@
+model,isekai coef,robust SE,CI low,CI high,p,n,R^2
+(1) isekai only,-0.027,0.043,-0.112,0.057,0.523,4439,0.0
+"(2) + era, source, rating, episodes",-0.032,0.044,-0.118,0.053,0.461,4439,0.176
+(3) + popularity (log list users),-0.154,0.038,-0.228,-0.081,0.0,4439,0.424

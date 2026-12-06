@@ -1,0 +1,7 @@
+data,model,n,isekai coef,CI low,CI high
+all titles (baseline),"(2) + era, source, rating, episodes",4439,-0.032,-0.118,0.053
+all titles (baseline),(3) + popularity (log list users),4439,-0.154,-0.228,-0.081
+minus flagged isekai outliers,"(2) + era, source, rating, episodes",4437,-0.029,-0.113,0.055
+minus flagged isekai outliers,(3) + popularity (log list users),4437,-0.151,-0.222,-0.08
+minus all titles with |studentized residual| > 3,"(2) + era, source, rating, episodes",4409,-0.037,-0.121,0.046
+minus all titles with |studentized residual| > 3,(3) + popularity (log list users),4409,-0.156,-0.227,-0.085

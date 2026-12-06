@@ -1,0 +1,3 @@
+title,year,mean,num_scoring_users,z_score,stud_resid,flag_z,flag_iqr,flag_resid
+Re:Zero kara Hajimeru Isekai Seikatsu 4th Season,2026,9.05,188880,2.97,2.98,False,True,False
+Conception,2018,4.56,56699,-3.57,-3.48,True,True,True
