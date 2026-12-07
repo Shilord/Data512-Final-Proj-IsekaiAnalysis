@@ -225,3 +225,7 @@ secrets.txt
 
 # Claude Code guidance file (local only)
 CLAUDE.md
+
+# Generated MAL data (recreate with scripts/data-retrieval.ipynb)
+data/mal_anime.jsonl
+data/mal_anime.parquet
